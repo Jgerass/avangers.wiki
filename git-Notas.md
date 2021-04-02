@@ -1,0 +1,4 @@
+# Notas de git 
+
+objetivo de esta pagina:
+1.- agregar comando o notas sobre git (lineas de comando, definiciones, objservaciones, concluciones, dudas o pregutas)
